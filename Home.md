@@ -7,4 +7,4 @@ Please add or vote for cookbook topics below. We'll try to add them in most popu
 * Paginate through a very large list of items: baris
 * Push live data updates from the server with Sente: baris
 * Configuring UI rendering for lazy loads: egracer
-* sync request/response to an existing server (setup as stu sierra component) where messages are in query syntax format: cjmurphy
+* Sync request/response to an existing server (setup as stu sierra component) where messages are in query syntax format: cjmurphy
