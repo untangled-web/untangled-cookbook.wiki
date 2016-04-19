@@ -8,3 +8,5 @@ Please add or vote for cookbook topics below. We'll try to add them in most popu
 * Push live data updates from the server with Sente: baris
 * Configuring UI rendering for lazy loads: egracer
 * Sync communication to an existing server (from untangled server) where messages from client are in query syntax format: cjmurphy
+* Simple CRUD example - Wizard-like form filling: baris
+ * Using basic components like - textfield, checkbox, combobox, datepicker, file-upload, ...
