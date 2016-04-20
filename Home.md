@@ -11,3 +11,4 @@ Please add or vote for cookbook topics below. We'll try to add them in most popu
 * Simple CRUD example - Wizard-like form filling: baris
  * Using basic components like - textfield, checkbox, combobox, datepicker, file-upload, ...
 * Handling routing/browser history and tying it to state (pushState/popState, etc): therabidbanana
+* Query caching (as shown in [om.next docs](https://github.com/omcljs/om/wiki/Remote-Synchronization-Tutorial) ): therabidbanana
