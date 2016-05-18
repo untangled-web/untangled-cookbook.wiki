@@ -4,7 +4,7 @@ Please add or vote for cookbook topics below. We'll try to add them in most popu
 
 * Server-side security for UI-generated queries: baris, therabidbanana (COMPLETE)
 * Generate a new entity (UI/Server): baris
-* Paginate through a very large list of items: baris, darrellesh, pithyless (IN PROGRESS)
+* Paginate through a very large list of items: baris, darrellesh, pithyless (COMPLETE)
 * Push live data updates from the server with Sente: baris, therabidbanana
 * Configuring UI rendering for lazy loads: egracer, currentoor, pithyless
 * Sync communication to an existing server (from untangled server) where messages from client are in query syntax format: cjmurphy
