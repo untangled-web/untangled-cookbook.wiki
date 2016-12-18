@@ -11,3 +11,4 @@ Please add or vote for cookbook topics below. We'll try to add them in most popu
 * Tabbed interface using a union, where the content of each pane is one or more components from (client) app state: cjmurphy
 * Offline web app (for mobile mainly): usage with DataScript: @veggiemonk
 * Showing a simple loader while requesting data from server: @veggiemonk
+* social news example @sova
